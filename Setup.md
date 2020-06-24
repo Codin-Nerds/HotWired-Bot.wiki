@@ -68,3 +68,11 @@ Click the blue **“Copy” button on the right side**. This is the URL you’ll
 Go to that URL and you’ll see a page that looks sort of like this (see below). Here you’ll want to select the server you’re adding your bot to, double-check the permissions you’re giving your bot, and then continue to the next step.
 
 You’ll likely get an **“I’m not a robot” captcha message on the next screen**. Solve the captcha and continue.
+
+Wolfram Token
+------------
+The wolfram alpha Engine requires you to create an Account, and Go to the [developers portal](https://products.wolframalpha.com/api/) and create a api access, And get the Token, when creating a new app.
+
+Scrapestack Token
+-----------------
+The Scrapestack developer API Access key can be obtained after registering a new account [here](https://scrapestack.com/)
