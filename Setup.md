@@ -12,7 +12,6 @@ This project makes use of various tokens from different source, and they are use
 ```
 BOT_TOKEN="Your discord bot token here"
 WOLFRAM_APPID="wolfram appid here"
-SCRAPESTACK="scrapestack token here"
 ```
 
 Getting the Discord bot token
@@ -72,7 +71,3 @@ You’ll likely get an **“I’m not a robot” captcha message on the next scr
 Wolfram Token
 ------------
 The wolfram alpha Engine requires you to create an Account, and Go to the [developers portal](https://products.wolframalpha.com/api/) and create a api access, And get the Token, when creating a new app.
-
-Scrapestack Token
------------------
-The Scrapestack developer API Access key can be obtained after registering a new account [here](https://scrapestack.com/)
